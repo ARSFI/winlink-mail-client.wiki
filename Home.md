@@ -13,3 +13,12 @@ Embedded web server - some possible candidates
 * https://github.com/unosquare/embedio
 * https://mongoose.ws/
 
+## Development Tools
+* C#, Javascript, HTML, CSS
+
+## Supported Browsers
+Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox
+
+## Desired Features
+
+
