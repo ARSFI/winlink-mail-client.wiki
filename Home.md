@@ -4,7 +4,7 @@
 ## Design Goals
 * Cross platform
 * Easy to setup and use
-* Use standard/accepted UI design practices - i.e. shortcuts
+* Use standard/accepted UI design practices
 * Web browser GUI if feasible
 * Modular - mail client, modems, radio control, etc.
 
@@ -21,4 +21,5 @@ Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox
 
 ## Desired Features
 
+* proper use of shortcuts for menu and other UI items
 
