@@ -1,3 +1,15 @@
-= A Winlink Mail Client
+# A Winlink Mail Client
 
+
+## Design Goals
+* Cross platform
+* Easy to setup and use
+* Use standard/accepted UI design practices - i.e. shortcuts
+* Web browser GUI if feasible
+* Modular - mail client, modems, radio control, etc.
+
+Embedded web server - some possible candidates
+
+* https://github.com/unosquare/embedio
+* https://mongoose.ws/
 
