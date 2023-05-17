@@ -24,5 +24,5 @@ Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox
 ## Desired Features
 
 * ability to search mail messages
-* proper use of shortcuts for menu and other UI items
+* use of shortcuts for menu and other UI items
 
