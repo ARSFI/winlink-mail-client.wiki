@@ -15,7 +15,7 @@ Embedded web server - some possible candidates
 * https://mongoose.ws/
 
 ## Development Tools
-* C#, Javascript, HTML, CSS
+* C# (for business logic), Javascript, HTML, CSS, other (for UI)
 
 ## Supported Browsers
 Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox
