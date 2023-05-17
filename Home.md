@@ -8,7 +8,7 @@
 * Complete separation between UI and business logic
 * Web browser GUI if feasible
 * Modular - mail client, modems, radio control, etc.
-* Make use of existing open source libraries such as [HamLib](https://github.com/Hamlib/Hamlib)
+* Make use of existing open source libraries such as [Hamlib](https://github.com/Hamlib/Hamlib)
 
 Embedded web server - some possible candidates
 
