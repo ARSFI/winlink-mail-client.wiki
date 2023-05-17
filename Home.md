@@ -5,7 +5,7 @@
 * Cross platform
 * Easy to setup and use
 * Use standard/accepted UI design practices
-* Complete separation between UI and business logic
+* Separation between UI and business logic
 * Web browser GUI if feasible
 * Modular - mail client, modems, radio control, etc.
 * Make use of existing open source libraries such as [Hamlib](https://github.com/Hamlib/Hamlib)
