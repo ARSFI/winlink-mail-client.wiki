@@ -1,4 +1,4 @@
-# Ab Open Source Winlink Mail Client
+# An Open Source Winlink Mail Client
 
 
 ## Design Goals
