@@ -8,6 +8,7 @@
 * Complete separation between UI and business logic
 * Web browser GUI if feasible
 * Modular - mail client, modems, radio control, etc.
+* Make use of existing open source libraries such as [Ham Radio Deluxe](https://www.hamradiodeluxe.com/)
 
 Embedded web server - some possible candidates
 
