@@ -30,6 +30,7 @@ Embedded web server - some possible candidates
 * support user defined mail folders
 * support drag-and-drop between folders
 * support group addresses
+* support multiple languages in the UI
 
 
 
