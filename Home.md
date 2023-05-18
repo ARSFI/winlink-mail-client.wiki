@@ -21,12 +21,12 @@
 * support keyboard shortcuts for menu and other UI elements
 * support for forms
 * export/import messages
-* support winlink catalog requests
-* support grib file request
+* support winlink catalog
+* support grib files
 * support user defined mail folders
 * support drag-and-drop between folders
 * support group addresses
-* support multiple languages in the UI
+* support for multiple languages in the UI
 
 ## Development Tools
 * C# (for business logic), Javascript, HTML, CSS, other (for UI)
