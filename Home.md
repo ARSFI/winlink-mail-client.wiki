@@ -19,6 +19,18 @@ Embedded web server - some possible candidates
 
 ## Desired Features
 
+* support 'normal' email client features such as read, reply, forward, print, save, etc.
+* spell check
 * ability to search mail messages
-* use of shortcuts for menu and other UI elements
+* support keyboard shortcuts for menu and other UI elements
+* support for forms
+* export/import messages
+* support winlink catalog requests
+* support grib file request
+* support user defined mail folders
+* support drag-and-drop between folders
+* support group addresses
+
+
+
 
