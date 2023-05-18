@@ -1,6 +1,7 @@
 # An Open Source Winlink Mail Client
 
 ## Design Goals
+
 * Cross platform
 * Easy to setup and use
 * Use standard/accepted UI design practices
@@ -11,6 +12,7 @@
 * Make use of existing open source libraries such as [Hamlib](https://github.com/Hamlib/Hamlib)
 
 ## Desired Features
+
 * support 'normal' email client features such as read, reply, forward, print, save, etc.
 * spell check
 * ability to search mail messages
@@ -25,9 +27,11 @@
 * support for multiple languages in the UI
 
 ## Development Tools
+
 * C# (for business logic), Javascript, HTML, CSS, other (for UI)
 
 ## Notes
+
 * Embedded web server - some possible candidates
    * https://github.com/unosquare/embedio
    * https://mongoose.ws/
