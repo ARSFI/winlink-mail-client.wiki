@@ -29,6 +29,7 @@
 ## Development Tools
 
 * C# (for business logic), Javascript, HTML, CSS, other (for UI)
+* [Angular](https://angular.io/) may be a good choice for UI development
 
 ## Notes
 
