@@ -6,15 +6,12 @@
 * Use standard/accepted UI design practices
 * Separation between UI and business logic
 * Web browser GUI if feasible 
-  * supporting Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox
+  * Support Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox
   * Embedded web server - some possible candidates
      * https://github.com/unosquare/embedio
      * https://mongoose.ws/
 * Modular - mail client, modems, radio control, etc.
 * Make use of existing open source libraries such as [Hamlib](https://github.com/Hamlib/Hamlib)
-
-## Development Tools
-* C# (for business logic), Javascript, HTML, CSS, other (for UI)
 
 ## Desired Features
 
@@ -31,6 +28,8 @@
 * support group addresses
 * support multiple languages in the UI
 
+## Development Tools
+* C# (for business logic), Javascript, HTML, CSS, other (for UI)
 
 
 
