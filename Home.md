@@ -1,6 +1,5 @@
 # An Open Source Winlink Mail Client
 
-
 ## Design Goals
 * Cross platform
 * Easy to setup and use
