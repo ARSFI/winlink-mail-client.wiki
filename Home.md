@@ -30,6 +30,7 @@
 
 * C# (for business logic), Javascript, HTML, CSS, other (for UI)
 * [Angular](https://angular.io/) may be a good choice for UI development
+* [CKEditor 5](https://ckeditor.com/blog/best-wysiwyg-editor-for-angular-react/) is an editor that works nicely with Angular
 
 ## Notes
 
