@@ -25,7 +25,7 @@
 * support drag-and-drop between folders
 * support group addresses
 * support for multiple languages in the UI
-* ability to show message list with messages from multiple accounts [#1](../issues/3)
+* ability to show message list with messages from multiple accounts [#003](../issues/3)
 
 ## Development Tool Ideas
 
