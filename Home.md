@@ -27,6 +27,7 @@
 * support for multiple languages in the UI
 * ability to show message list with messages from multiple accounts [#003](../issues/3)
 * (From [#7](../issues/7)) Lower overhead way of sending/receiving Winlink Forms
+* Multiple profile support (i.e. one profile for home and another for portable) -- https://github.com/ARSFI/winlink-mail-client/issues/5
 
 ## Development Tool Ideas
 
