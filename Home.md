@@ -26,7 +26,7 @@
 * support group addresses
 * support for multiple languages in the UI
 * ability to show message list with messages from multiple accounts [#003](../issues/3)
-* (From #7) Lower overhead way of sending/receiving Winlink Forms
+* (From [#7](../issues/7)) Lower overhead way of sending/receiving Winlink Forms
 
 ## Development Tool Ideas
 
