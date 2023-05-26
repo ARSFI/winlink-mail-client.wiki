@@ -29,6 +29,12 @@
 * (From [#7](../issues/7)) Lower overhead way of sending/receiving Winlink Forms
 * Multiple profile support (i.e. one profile for home and another for portable) -- https://github.com/ARSFI/winlink-mail-client/issues/5
     * Prefer dynamic switching while app is running, but command line switch is also acceptable
+* Mode support:
+    * PACTOR (including [rig control](https://github.com/ARSFI/winlink-mail-client/issues/8) through the modem)
+    * Packet
+    * ARDOP
+    * VARA (HF/FM)
+    * Potential future modes (ex: [FreeDATA](https://freedata.app/))
 
 ## Development Tool Ideas
 
