@@ -40,6 +40,7 @@
 
 * Javascript, HTML, CSS, other (for UI)
 * [Angular](https://angular.io/) may be a good choice for UI development
+* [Backbone.js](https://backbonejs.org/) is another
 * [CKEditor 5](https://ckeditor.com/blog/best-wysiwyg-editor-for-angular-react/) is an editor that works nicely with Angular
 
 ## Notes
