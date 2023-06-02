@@ -24,6 +24,7 @@
 * support user defined mail folders
 * support drag-and-drop between folders
 * support group addresses
+* support radio-only and peer-to-peer
 * support for multiple languages in the UI
 * ability to show message list with messages from multiple accounts [#003](../issues/3)
 * (From [#7](../issues/7)) Lower overhead way of sending/receiving Winlink Forms
