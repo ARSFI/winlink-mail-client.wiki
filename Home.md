@@ -6,7 +6,7 @@
 * Easy to setup and use
 * Use standard/accepted UI design practices
 * Separation between UI and business logic
-* Web browser GUI if feasible 
+* Web browser GUI 
 * Support Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox
 * Modular - mail client, modems, radio control, etc.
 * Make use of existing open source libraries such as [Hamlib](https://github.com/Hamlib/Hamlib)
