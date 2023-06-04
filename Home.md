@@ -26,7 +26,7 @@
 * support group addresses
 * support radio-only and peer-to-peer
 * support for multiple languages in the UI
-* honor decimal separator based on system local or config settings (period vs. comma)
+* honor decimal separator based on system locale or config settings (period vs. comma)
 * ability to show message list with messages from multiple accounts [#003](../issues/3)
 * (From [#7](../issues/7)) Lower overhead way of sending/receiving Winlink Forms
 * Multiple profile support (i.e. one profile for home and another for portable) -- https://github.com/ARSFI/winlink-mail-client/issues/5
