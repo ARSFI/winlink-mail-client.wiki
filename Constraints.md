@@ -1,0 +1,3 @@
+One fundamental restriction with Winlink mail is the protocol that is used between clients, gateways, and the Central Message Server (CMS) itself. This is the FBB forwarding protocol that was introduced in the height of the BBS days: https://www.f6fbb.org/protocole.html . Winlink author Vic Poor extended the FBB protocol to level 2 (B2F) to allow for attachments.
+
+Winlink mail is not SMTP/Internet mail. It uses a streamlined protocol designed to send and receive short messages over radio frequencies. The protocol used to accept/parse/send messages has fields for DATE, MID, FROM, TO, CC, BODY, and FILE (attachments). Extending this protocol is beyond the scope of this project.
