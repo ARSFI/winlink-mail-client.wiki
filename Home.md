@@ -15,7 +15,7 @@
 
 * support 'normal' email client features such as read, reply, forward, print, save, etc.
 * spell check
-* ability to search mail messages
+* ability to search and filter mail messages
 * support keyboard shortcuts for menu and other UI elements
 * support for forms
 * export/import messages
