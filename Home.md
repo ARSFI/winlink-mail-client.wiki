@@ -28,11 +28,11 @@
 * support for multiple languages in the UI
 * honor decimal separator based on system locale or config settings (period vs. comma)
 * ability to show message list with messages from multiple accounts [#003](../issues/3)
-* (From [#7](../issues/7)) Lower overhead way of sending/receiving Winlink Forms
-* Multiple profile support (i.e. one profile for home and another for portable) -- https://github.com/ARSFI/winlink-mail-client/issues/5
+* (From [#007](../issues/7)) Lower overhead way of sending/receiving Winlink Forms
+* Multiple profile support (i.e. one profile for home and another for portable) [#005](../issues/5)
     * Prefer dynamic switching while app is running, but command line switch is also acceptable
 * Mode support:
-    * PACTOR (including [rig control](https://github.com/ARSFI/winlink-mail-client/issues/8) through the modem)
+    * PACTOR (including [rig control, #008](../issues/8) through the modem)
     * Packet
     * ARDOP
     * VARA (HF/FM)
