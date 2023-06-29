@@ -50,5 +50,6 @@
 * Embedded web server - some possible candidates
    * https://github.com/unosquare/embedio
    * https://mongoose.ws/
+   * For a Python app one of [these](https://geekflare.com/python-web-servers/) might be appropriate.
 
 
