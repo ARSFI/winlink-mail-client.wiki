@@ -40,17 +40,16 @@
     * Potential future modes (ex: [FreeDATA](https://freedata.app/))
 
 ## Development Tool Ideas
-
 * Javascript, HTML, CSS, other (for UI)
+* [Svelte](https://svelte.dev/)
 * [Angular](https://angular.io/) may be a good choice for UI development
 * [Backbone.js](https://backbonejs.org/) is another
-* [CKEditor 5](https://ckeditor.com/blog/best-wysiwyg-editor-for-angular-react/) is an editor that works nicely with Angular
 
 ## Notes
 
 * Embedded web server - some possible candidates
-   * https://github.com/unosquare/embedio
-   * https://mongoose.ws/
-   * For a Python app one of [these](https://geekflare.com/python-web-servers/) might be appropriate.
+   * [Flask](https://flask.palletsprojects.com/en/2.3.x/)
+   * [Django](https://www.djangoproject.com/)
+   
 
 
