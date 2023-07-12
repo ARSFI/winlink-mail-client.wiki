@@ -10,6 +10,7 @@
 * Support Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox
 * Modular - mail client, modems, radio control, etc.
 * Make use of existing open source libraries such as [Hamlib](https://github.com/Hamlib/Hamlib)
+* UI elements that are not applicable to the current activity should be disabled or hidden
 
 ## Desired Features
 
