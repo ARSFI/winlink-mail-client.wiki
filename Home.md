@@ -15,6 +15,7 @@
 ## Desired Features
 
 * support 'normal' email client features such as read, reply, forward, print, save, etc.
+* act as a local email server supporting (pop, smtp, and imap) - similar to paclink
 * spell check
 * ability to search and filter mail messages
 * support keyboard shortcuts for menu and other UI elements
