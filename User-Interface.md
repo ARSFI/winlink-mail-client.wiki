@@ -21,3 +21,4 @@
 * Post Office
   * POP/IMAP, SMTP Settings
 
+UI elements that are not applicable to the current activity should be disabled or hidden
