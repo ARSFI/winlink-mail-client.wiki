@@ -38,6 +38,7 @@
     * ARDOP
     * VARA (HF/FM)
     * Potential future modes (ex: [FreeDATA](https://freedata.app/))
+* Ability to manage remotely - RF and Internet
 
 ## Development Tool Ideas
 * Javascript, HTML, CSS, other (for UI)
