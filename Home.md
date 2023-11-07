@@ -10,6 +10,7 @@
 * Support Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox
 * Modular - mail client, modems, radio control, etc.
 * Make use of existing open source libraries such as [Hamlib](https://github.com/Hamlib/Hamlib)
+* Documentation as online wiki which can optionally be downloaded for local offline use
 
 ## Desired Features
 
