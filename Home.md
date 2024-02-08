@@ -40,6 +40,8 @@
     * VARA (HF/FM)
     * Potential future modes (ex: [FreeDATA](https://freedata.app/))
 * Ability to manage remotely - RF and Internet
+* Export/Import all or partial settings
+* Automate support request prep - system config, logs, etc. 
 
 ## Development Tool Ideas
 * Javascript, HTML, CSS, other (for UI)
