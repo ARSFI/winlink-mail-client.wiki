@@ -42,7 +42,7 @@
 * Ability to manage remotely - RF and Internet
 * Export/Import all or partial settings
 * Automate support request prep - system config, logs, etc. 
-* Online help system that is mirrored to clients initially during installation and when changes are detected
+* Online help system that is mirrored to clients initially during installation and then when changes are detected
 
 ## Development Tool Ideas
 * Javascript, HTML, CSS, other (for UI)
