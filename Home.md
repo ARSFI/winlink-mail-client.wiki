@@ -10,7 +10,6 @@
 * Support Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox
 * Modular - mail client, modems, radio control, etc.
 * Make use of existing open source libraries such as [Hamlib](https://github.com/Hamlib/Hamlib)
-* Documentation as online wiki which can optionally be downloaded for local offline use
 
 ## Desired Features
 
@@ -42,7 +41,7 @@
 * Ability to manage remotely - RF and Internet
 * Export/Import all or partial settings
 * Automate support request prep - system config, logs, etc. 
-* Online help system that is mirrored to clients initially during installation and then when changes are detected
+* Online help system (wiki?) that is mirrored to clients initially during installation and then when changes are detected
 
 ## Development Tool Ideas
 * Javascript, HTML, CSS, other (for UI)
