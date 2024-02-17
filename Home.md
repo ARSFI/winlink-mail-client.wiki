@@ -53,7 +53,6 @@
 
 * Embedded web server - some possible candidates
    * [Flask](https://flask.palletsprojects.com/en/2.3.x/)
+   * [Gunicorn](https://gunicorn.org/)
    * [Django](https://www.djangoproject.com/)
-   
-
 
