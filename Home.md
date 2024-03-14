@@ -48,6 +48,7 @@
 * [Svelte](https://svelte.dev/)
 * [Angular](https://angular.io/) may be a good choice for UI development
 * [Backbone.js](https://backbonejs.org/) is another
+* [SQLite](https://www.sqlite.org/)
 
 ## Notes
 
