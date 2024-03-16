@@ -54,6 +54,6 @@
 
 * Embedded web server - some possible candidates
    * [Flask](https://flask.palletsprojects.com/en/2.3.x/)
-   * [Gunicorn](https://gunicorn.org/) **now windows support**
+   * [Gunicorn](https://gunicorn.org/) **No windows support**
    * [Django](https://www.djangoproject.com/)
 
