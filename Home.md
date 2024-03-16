@@ -56,4 +56,5 @@
    * [Flask](https://flask.palletsprojects.com/en/2.3.x/)
    * [Gunicorn](https://gunicorn.org/) **No windows support**
    * [Django](https://www.djangoproject.com/)
+   * [Waitress](https://flask.palletsprojects.com/en/2.3.x/deploying/waitress/)
 
