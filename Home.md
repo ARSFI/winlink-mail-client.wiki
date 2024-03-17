@@ -49,11 +49,13 @@
 * [Angular](https://angular.io/) may be a good choice for UI development
 * [Backbone.js](https://backbonejs.org/) is another
 * [SQLite](https://www.sqlite.org/)
+* [Flask](https://flask.palletsprojects.com/en/2.3.x/)
+* [Django](https://www.djangoproject.com/)
 
 ## Notes
 
 * Embedded web server - some possible candidates
-   * [Flask](https://flask.palletsprojects.com/en/2.3.x/)
+   * [Flask](https://flask.palletsprojects.com/en/2.3.x/) **web server not suitable for production**
    * [Gunicorn](https://gunicorn.org/) **No windows support**
    * [Waitress](https://flask.palletsprojects.com/en/2.3.x/deploying/waitress/)
 
