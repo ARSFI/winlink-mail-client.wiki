@@ -1,3 +1,0 @@
-- [x] Create initial project description
-- [ ] Draft overview of project
-- [ ] Public comments
