@@ -4,6 +4,7 @@
 - [x] Decide on development language - Python
 - [ ] Decide on development environment(s)
 - [ ] Implement Coding standards
+
 `Add Major Milestones`
 
 ## Design Goals
