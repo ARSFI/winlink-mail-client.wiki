@@ -4,7 +4,7 @@
 - [x] Decide on development language - Python
 - [x] Decide on development environment(s) - PyCharm, VSCode
 - [ ] Implement Coding standards
-** Possibly start with https://github.com/okfn/coding-standards/blob/master/README.md
+  * Possibly start with https://github.com/okfn/coding-standards/blob/master/README.md
 - [ ] Decide on license
 
 `**Add Major Milestones**`
