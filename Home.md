@@ -2,10 +2,10 @@
 
 ## Project Progress Tracker
 - [x] Decide on development language - Python
-- [ ] Decide on development environment(s)
+- [x] Decide on development environment(s) - PyCharm, VSCode, Visual Studio
 - [ ] Implement Coding standards
 
-`Add Major Milestones`
+`**Add Major Milestones**`
 
 ## Design Goals
 
@@ -50,6 +50,4 @@
 * Automate support request prep - system config, logs, etc. 
 * Online help system (wiki?) that is mirrored to clients initially during installation and then when changes are detected
 
-## Development Tools
-* PyCharm, VSCode, Visual Studio
 
