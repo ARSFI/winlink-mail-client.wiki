@@ -2,7 +2,7 @@
 
 ## Project Progress Tracker
 - [x] Decide on development language - Python
-- [x] Decide on development environment(s) - PyCharm, VSCode, Visual Studio
+- [x] Decide on development environment(s) - PyCharm, VSCode
 - [ ] Implement Coding standards
 
 `**Add Major Milestones**`
