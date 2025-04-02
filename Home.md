@@ -1,5 +1,11 @@
 # An Open Source Winlink Mail Client
 
+## Project Progress Tracker
+- [x] Decide on development language - Python
+- [ ] Decide on development environment(s)
+- [ ] Implement Coding standards
+`Add Major Milestones`
+
 ## Design Goals
 
 * Cross platform
@@ -43,20 +49,6 @@
 * Automate support request prep - system config, logs, etc. 
 * Online help system (wiki?) that is mirrored to clients initially during installation and then when changes are detected
 
-## Development Tool Ideas
-* Javascript, HTML, CSS, other (for UI)
-* [Svelte](https://svelte.dev/)
-* [Angular](https://angular.io/) may be a good choice for UI development
-* [Backbone.js](https://backbonejs.org/) is another
-
-## Backend
-* [SQLite](https://www.sqlite.org/)
-* [Flask](https://flask.palletsprojects.com/en/2.3.x/)
-* [Django](https://www.djangoproject.com/)
-
-## Notes
-* Embedded web server - some possible candidates
-   * [Flask](https://flask.palletsprojects.com/en/2.3.x/) **web server not suitable for production**
-   * [Gunicorn](https://gunicorn.org/) **No windows support**
-   * [Waitress](https://flask.palletsprojects.com/en/2.3.x/deploying/waitress/)
+## Development Tools
+* PyCharm, VSCode, Visual Studio
 
