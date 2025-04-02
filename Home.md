@@ -4,6 +4,7 @@
 - [x] Decide on development language - Python
 - [x] Decide on development environment(s) - PyCharm, VSCode
 - [ ] Implement Coding standards
+- [ ] Decide on license
 
 `**Add Major Milestones**`
 
