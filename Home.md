@@ -18,7 +18,7 @@
 * Modular - mail client, modems, radio control, etc.
 * Make use of existing open source libraries such as [Hamlib](https://github.com/Hamlib/Hamlib)
 * As much as possible - single codebase across all platforms
-* Backend API to allow for future GUI options
+* Backend API to allow for future options
 
 ## Desired Features
 
