@@ -7,7 +7,7 @@
   * Possibly start with https://github.com/okfn/coding-standards/blob/master/README.md
 - [ ] Decide on license
 
-`**Add Major Milestones**`
+`**Add Major Milestones Below**`
 
 ## Design Goals
 
