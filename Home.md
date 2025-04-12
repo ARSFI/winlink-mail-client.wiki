@@ -52,3 +52,4 @@
 - Export/Import all or partial settings
 - Automate support request prep - system config, logs, etc.
 - Online help system (wiki?) that is mirrored to clients initially during installation and then when changes are detected
+- User input should always be validated
